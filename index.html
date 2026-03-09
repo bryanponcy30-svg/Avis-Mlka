@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Avis sur moi</title>
+<style>
+body{
+font-family: Arial;
+background:#111;
+color:white;
+text-align:center;
+}
+
+input{
+padding:10px;
+width:200px;
+}
+
+button{
+padding:10px;
+margin:10px;
+}
+
+li{
+margin:10px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Donne ton avis sur moi</h1>
+
+<input id="avis" placeholder="Ton avis">
+<button onclick="poster()">Envoyer</button>
+
+<ul id="liste"></ul>
+
+<script>
+function poster(){
+let avis = document.getElementById("avis").value;
+let li = document.createElement("li");
+li.textContent = avis;
+document.getElementById("liste").appendChild(li);
+}
+</script>
+
+</body>
+</html>
